@@ -1,0 +1,8 @@
+{
+  "appId": "uz.atabek.slaydai",
+  "appName": "AI Slayd",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
